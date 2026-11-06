@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Chaila ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    color:white;
+    overflow-x:hidden;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.9) 1px, transparent 2px),
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,.7) 1.5px, transparent 3px),
+    radial-gradient(circle at 60% 70%, rgba(255,255,255,.8) 1px, transparent 2px),
+    radial-gradient(circle at 10% 80%, rgba(255,255,255,.6) 2px, transparent 4px),
+    radial-gradient(circle at 90% 90%, rgba(255,255,255,.7) 1px, transparent 2px),
+    linear-gradient(to bottom,#4da8ff 0%,#2b7cff 35%,#0b2f6d 70%,#04162f 100%);
+    background-size:100% 100%;
+    background-attachment:fixed;
+}
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    font-family:"Great Vibes",cursive;
+    font-size:80px;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+p{
+    max-width:700px;
+    line-height:1.8;
+    font-size:20px;
+}
+
+button{
+    margin-top:35px;
+    padding:18px 40px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:#ff4d6d;
+    color:white;
+    font-size:20px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.card{
+    width:100%;
+    max-width:800px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:35px;
+}
+
+#mensaje{
+    display:none;
+    animation:fade 1s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.corazon{
+    position:fixed;
+    color:#ff4d6d;
+    animation:caer linear forwards;
+    top:-20px;
+}
+
+@keyframes caer{
+
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+
+}
+.contenedor-foto{
+    position:relative;
+    display:inline-block;
+    margin-bottom:30px;
+}
+
+.foto-romantica{
+    width:100%;
+    max-width:450px;
+    border-radius:25px;
+    border:5px solid rgba(255,255,255,.25);
+    box-shadow:0 0 35px rgba(255,255,255,.35);
+    display:block;
+}
+
+.flecha{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:rgba(0,0,0,.35);
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+    transition:.3s;
+    z-index:10;
+}
+
+.flecha:hover{
+    background:rgba(255,77,109,.9);
+    transform:translateY(-50%) scale(1.1);
+}
+
+.izquierda{
+    left:15px;
+}
+
+.derecha{
+    right:15px;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+.foto-contador{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid rgba(255,255,255,.35);
+    box-shadow:0 0 30px rgba(255,255,255,.4);
+    margin-bottom:25px;
+    animation:flotar 3s ease-in-out infinite;
+}
+
+.tiempo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.caja{
+    width:120px;
+    padding:20px;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.caja:hover{
+    transform:translateY(-8px) scale(1.05);
+}
+
+.caja span{
+    display:block;
+    font-size:45px;
+    font-weight:700;
+    color:white;
+}
+
+.caja p{
+    margin-top:8px;
+    font-size:18px;
+    color:#dceeff;
+}
+
+@keyframes flotar{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section>
+
+<h1>Para ti, Chaila ❤️</h1>
+
+<div class="card">
+
+<p>
+
+No importa la distancia que hoy nos separe.
+
+Cada día encuentro una nueva razón para sonreír gracias a ti.
+
+Gracias por existir, por aparecer en mi vida y por hacer que incluso los días más normales se conviertan en recuerdos especiales.
+
+</p>
+
+<button onclick="mostrar()">
+
+Presioname 🩵
+
+</button>
+
+</div>
+
+</section>
+
+<section id="mensaje">
+
+<div class="card">
+<div class="contenedor-foto">
+
+    <button class="flecha izquierda" onclick="anterior()">❮</button>
+
+    <img src="foto1.jpg" id="fotoCarrusel" class="foto-romantica">
+
+    <button class="flecha derecha" onclick="siguiente()">❯</button>
+
+</div>
+
+<h2>Eres mi lugar favorito.</h2>
+
+<p>
+
+Si pudiera pedir un deseo, sería detener el tiempo cada vez que estoy contigo.
+
+No sé qué nos depare el futuro, pero sí sé que quiero seguir escribiendo nuestra historia.
+
+Gracias por quererme, por escucharme y por regalarme tantos momentos hermosos.
+
+Te prometo seguir esforzándome para hacerte feliz.
+
+Te quiero muchisimo.
+
+❤️
+</p>
+<br><br>
+<h2>Siempre tú.</h2>
+<button onclick="mostrarContador()">
+🩵 Ver nuestro tiempo juntos
+</button>
+</div>
+
+</section>
+<section id="contador" style="display:none;">
+
+<div class="card">
+<div class="contenedor-foto">
+    <img src="fotos.jpg" class="foto-contador">
+</div>
+
+<h2>❤️ Nuestro tiempo juntos ❤️</h2>
+
+<div class="tiempo">
+
+<div class="caja">
+<span id="dias">0</span>
+<p>Días</p>
+</div>
+
+<div class="caja">
+<span id="horas">0</span>
+<p>Horas</p>
+</div>
+
+<div class="caja">
+<span id="minutos">0</span>
+<p>Minutos</p>
+</div>
+
+<div class="caja">
+<span id="segundos">0</span>
+<p>Segundos</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function mostrar(){
+
+    document.getElementById("mensaje").style.display="flex";
+
+    document.getElementById("musica").play();
+
+    window.scrollTo({
+        top:window.innerHeight,
+        behavior:"smooth"
+    });
+
+}function mostrarContador(){
+
+    document.getElementById("contador").style.display="flex";
+
+    window.scrollTo({
+        top:window.innerHeight*2,
+        behavior:"smooth"
+    });
+
+}
+
+setInterval(()=>{
+
+let corazon=document.createElement("div");
+
+corazon.className="corazon";
+
+corazon.innerHTML="❤";
+
+corazon.style.left=Math.random()*100+"vw";
+
+corazon.style.fontSize=(20+Math.random()*30)+"px";
+
+corazon.style.animationDuration=(4+Math.random()*5)+"s";
+
+document.body.appendChild(corazon);
+
+setTimeout(()=>{
+
+corazon.remove();
+
+},9000);
+
+},250);
+const inicio = new Date("2026-06-05T18:00:00");
+
+function actualizarContador(){
+
+    const ahora = new Date();
+
+    const diferencia = ahora - inicio;
+
+    const dias = Math.floor(diferencia/(1000*60*60*24));
+
+    const horas = Math.floor((diferencia/(1000*60*60))%24);
+
+    const minutos = Math.floor((diferencia/(1000*60))%60);
+
+    const segundos = Math.floor((diferencia/1000)%60);
+
+    document.getElementById("dias").innerHTML=dias;
+    document.getElementById("horas").innerHTML=horas;
+    document.getElementById("minutos").innerHTML=minutos;
+    document.getElementById("segundos").innerHTML=segundos;
+
+}
+const fotos = [
+    "foto1.jpg",
+    "foto2.jpg",
+    "foto3.jpg",
+    "foto4.jpg"
+];
+
+let indice = 0;
+
+function siguiente(){
+    indice = (indice + 1) % fotos.length;
+    document.getElementById("fotoCarrusel").src = fotos[indice];
+}
+
+function anterior(){
+    indice = (indice - 1 + fotos.length) % fotos.length;
+    document.getElementById("fotoCarrusel").src = fotos[indice];
+}
+
+actualizarContador();
+
+setInterval(actualizarContador,1000);
+
+</script>
+
+</body>
+</html>
